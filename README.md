@@ -11,6 +11,17 @@ Ask in Malayalam. A hand-drawn arrow points at the next button and the companion
 
 **[Watch the demo on YouTube](https://www.youtube.com/watch?v=YsxJdO9J-Xs)**: GasUndo, YouTube and Gmail, guided by voice in Malayalam.
 
+## Built in about 25 hours
+
+| | |
+|---|---|
+| **199 commits** | from 21 Nov, 19:09 to 22 Nov, 20:15 IST |
+| **252 tests** | in 31 test files, plus **25 QA checks** that replay real pages and follow the pointer the way a person would |
+| **4 sites, 4 languages** | GasUndo, YouTube, Gmail and a KSEB practice page, in Malayalam, Hindi, Kannada and English |
+| **1 verified AI repair** | a bug found by our QA, fixed by Devin in a PR, re-run on Devin's exact commit, then merged by a human |
+
+I ran the build as a small agent team in Conductor: one model planned and reviewed, two coding agents built in separate worktrees, and a QA agent replayed every flow before anything merged. The ledger is in [docs/build-board.md](docs/build-board.md).
+
 ## Who it's for
 
 Parents and grandparents, and anyone who can read a letter but doesn't know that "Compose" means "write one". In Kerala, only about half of adults can send an email (MoSPI CMS 2025). The websites people need are in English, so they wait for someone to come home and click for them. The companion teaches them instead.
@@ -37,7 +48,7 @@ Parents and grandparents, and anyone who can read a letter but doesn't know that
 
 YouTube also handles faster, pause and play, mute, Malayalam subtitles and full screen.
 
-**Languages.** Malayalam and English have been tested live. Hindi and Kannada are implemented and covered by offline tests; live verification is pending.
+**Languages.** Malayalam, Hindi, Kannada and English are built in. Malayalam and English are tested live; Hindi and Kannada are covered by offline tests, and live checks are pending. The voice layer is Sarvam, so the companion can grow to the 11 languages Sarvam's Bulbul voice speaks (Tamil, Telugu, Bengali, Marathi, Gujarati, Punjabi, Odia and the rest). Each new language needs its panel words and a live test.
 
 **Privacy.** The reader skips passwords and typed values and reduces URLs to the site name. In Gmail it sees only interface labels such as **Compose**, **To** and **Send**, never your subjects, recipients or messages.
 
